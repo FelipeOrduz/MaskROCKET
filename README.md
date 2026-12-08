@@ -147,8 +147,8 @@ The main result files and corresponding digests are recorded in `resultados/16_c
 - [aeon toolkit](https://github.com/aeon-toolkit/aeon), version 1.4.0. See the original source and its license for third-party components.
 - [DTW with missing values](https://github.com/aras-y/DTW_with_missing_values), Yurtman et al.; the specialist baseline in this repository is an independent reimplementation.
 
-Generative AI (ChatGPT) assisted with code development and manuscript drafting. Experimental outputs and the final scientific interpretation should be reviewed and approved by the authors.
+
 
 ## Citation and licensing
 
-This repository accompanies the MaskROCKET manuscript. A formal manuscript citation and a project license will be added once the authors confirm the bibliographic details and licensing terms. Third-party datasets and software remain subject to their respective terms.
+This repository accompanies the MaskROCKET manuscript. A formal manuscript citation will be added when bibliographic details are available. The original project source code is distributed under the [MIT License](LICENSE). Third-party datasets and software remain subject to their respective terms. The license does not grant rights to third-party datasets or software.

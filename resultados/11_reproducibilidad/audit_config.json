@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "script_sha256": "0ec582b3d43b1c121eb8ab77a19236333cef0330dde5dd6dd22196afc657cec2",
+  "stage06_sha256": "5d367ec84eb727b31aa083fe5d204b58429c97ae2313dbc0e42e7bd979076a40",
+  "stage10_sha256": "eecf43b00d500ec8d4a5d233d69a8b950022b45cba94ab49e54233d01024673b",
+  "protocol_sha256": "266aea571b7f4dcec5196d00d5d7453e13612c498e5e4a2f7db1c8061404209c",
+  "jobs": 2,
+  "tolerance": 1e-09,
+  "python": "3.12.10",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 8,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\orduz\\Desktop\\MaskROCKET\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 8,
+      "prefix": "vcomp",
+      "filepath": "C:\\Users\\orduz\\Desktop\\MaskROCKET\\.venv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 8,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\orduz\\Desktop\\MaskROCKET\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ]
+}

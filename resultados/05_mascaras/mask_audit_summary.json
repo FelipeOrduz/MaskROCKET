@@ -1,0 +1,84 @@
+{
+  "script_version": "1.0",
+  "script_sha256": "c97af69137d4a5b7c0f59bf6c49bf58eff2256b0c95627e86f053c8eb831e2ef",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "protocol_summary_sha256": "266aea571b7f4dcec5196d00d5d7453e13612c498e5e4a2f7db1c8061404209c",
+  "development_datasets": 24,
+  "development_train_read": 13813,
+  "audit_series": 724,
+  "confirmatory_series_read": 0,
+  "test_series_read": 0,
+  "mask_realizations": 57920,
+  "mask_stream_sha256": "89c0371711101684b08ec4041dc6b88d513c5adcef55e0c7ca249dc546db3d7d",
+  "rates_pct": [
+    0,
+    5,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80
+  ],
+  "replicates": 2,
+  "mechanisms": [
+    "random",
+    "block",
+    "intermittent",
+    "value_dependent"
+  ],
+  "global_diagnostic_at_50pct": [
+    {
+      "mechanism": "block",
+      "requested_pct": 50,
+      "n_datasets": 24,
+      "complete_window_fraction": 0.24919838017217907,
+      "empty_window_fraction": 0.27870295946482354,
+      "valid_kernel_fraction": 0.6259494508258983,
+      "raw_unbalanced_kernel_fraction": 0.42963486333964535,
+      "mean_effective_support": 0.4406324626040694
+    },
+    {
+      "mechanism": "intermittent",
+      "requested_pct": 50,
+      "n_datasets": 24,
+      "complete_window_fraction": 0.13896867673232063,
+      "empty_window_fraction": 0.13454810791132243,
+      "valid_kernel_fraction": 0.756942294379953,
+      "raw_unbalanced_kernel_fraction": 0.6499114678731833,
+      "mean_effective_support": 0.45115740641883934
+    },
+    {
+      "mechanism": "random",
+      "requested_pct": 50,
+      "n_datasets": 24,
+      "complete_window_fraction": 0.001508477788533986,
+      "empty_window_fraction": 0.0017161073776817632,
+      "valid_kernel_fraction": 0.862728842666966,
+      "raw_unbalanced_kernel_fraction": 0.8223939271293316,
+      "mean_effective_support": 0.4351847781800222
+    },
+    {
+      "mechanism": "value_dependent",
+      "requested_pct": 50,
+      "n_datasets": 24,
+      "complete_window_fraction": 0.00790238811798334,
+      "empty_window_fraction": 0.00919855276219152,
+      "valid_kernel_fraction": 0.8440130092951953,
+      "raw_unbalanced_kernel_fraction": 0.8153769778396293,
+      "mean_effective_support": 0.4420223217818065
+    }
+  ],
+  "issues": [],
+  "mask_audit_verified": true,
+  "output_sha256": {
+    "audit_sample.csv": "5d52d2a6e3a4137d0921891db192bdb245825fbe9c7413ff7fc14853930f1cca",
+    "mask_config.json": "4ef9c272be169bde354779cfe2225e43bd5ddeded1e4fbc94949d0aeac2c8134",
+    "mask_rates.csv": "7c3862363c515b43d3c24c90e5f500a7d4ad610ab5908f827e9d988a4c097840",
+    "window_support_by_dataset.csv": "4ea7ffccd4feb526650d45ecd4d140c397aee2d127455514c4d55640e3384728",
+    "window_support_by_dilation.csv": "f8517b4da6e8f85cebbafd300e87eb6bdc8dfdc992d79c213c689d09de685cab",
+    "window_support_global.csv": "6d7a2f811ccddfff8655d76281501512b1367b3d3607ddb1e42d0fc1a61eb511"
+  }
+}

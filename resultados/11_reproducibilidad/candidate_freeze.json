@@ -1,0 +1,56 @@
+{
+  "status": "candidate_frozen_for_primary_controlled_comparison",
+  "candidate": "gap_weighted",
+  "baseline": "official_linear",
+  "ablations": [
+    "support_valid",
+    "support_weighted"
+  ],
+  "transform": "aeon 1.4.0 MiniRocket; official padding and thresholds; codigo10.gap_weighted unchanged",
+  "features": 1008,
+  "seed": 2026,
+  "alpha": 1.0,
+  "solver": "lsqr",
+  "scaler": "StandardScaler(with_mean=False)",
+  "threads": 2,
+  "training": "clean official TRAIN only",
+  "evaluation": "88 frozen confirmatory datasets; official TEST; no tuning",
+  "primary": "equal-weight dataset mean Macro-F1 difference; average over 4 mechanisms x 3 rates x 5 mask replicates",
+  "rates_pct": [
+    20,
+    50,
+    80
+  ],
+  "mechanisms": [
+    "random",
+    "block",
+    "intermittent",
+    "value_dependent"
+  ],
+  "replicates": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "secondary": [
+    "balanced accuracy",
+    "accuracy",
+    "clean equivalence",
+    "per-mechanism results",
+    "family-aware sensitivity",
+    "time and peak memory measured separately"
+  ],
+  "statistics": "paired dataset and family-aware sensitivity; predefine inference and comparator protocol before TEST",
+  "development_scores": {
+    "official_linear": 0.5412789313535779,
+    "support_valid": 0.5952702707166567,
+    "support_weighted": 0.5959165465944806,
+    "gap_weighted": 0.6012983110405552
+  },
+  "stage10_config_sha256": "18e5abc5b4401d66c683aa31e20344b9202df48abcf1b405dc28e74b017557b8",
+  "stage10_script_sha256": "53b4aa1237cc3be61a2ed5a506714c4e64d64333a7666704a01983e74e6e38a9",
+  "protocol_sha256": "266aea571b7f4dcec5196d00d5d7453e13612c498e5e4a2f7db1c8061404209c",
+  "note": "External benchmark and efficiency implementation/protocol still require specification before accessing TEST. No superiority claim outside development."
+}

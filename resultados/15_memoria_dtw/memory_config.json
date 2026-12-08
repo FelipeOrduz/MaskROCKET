@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "script_sha256": "a5633c44d2930d0ea0b9a45cf815cea3abc92f400c04be7660213be150f878fd",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "freeze_sha256": "2e607f05ce644cc99444e981ea7c82723f059ac25e6d0a3f02053748a3cca68e",
+  "stage14_summary_sha256": "2ee6795be7a2946ffe413d9652b71c75ee0e38fcf07e94bb7de6bda1d572d622",
+  "stage13_summary_sha256": "995f45aa2a7bce3c004e442d11d7ad422b7f0c283c27e5a6e49aa572ae2466ac",
+  "source_hashes": {
+    "codigo12.py": "26e4064247b192cc14c600c7fce4561900ce6b4f648e8357459dae820bbedde0",
+    "codigo13_corregido.py": "0e564adb2bae185582197410468fb0e6461eaa1cfbdf811390b9fba2e95af0c0",
+    "codigo14.py": "3fbd97dd07bb72829cf880057738f560aabe8b3b0d99482bb554d696e257af76"
+  },
+  "datasets": [
+    "ArrowHead",
+    "BME",
+    "BeetleFly",
+    "BirdChicken",
+    "CBF",
+    "Coffee",
+    "Plane",
+    "SmoothSubspace"
+  ],
+  "methods": [
+    "official_linear",
+    "gap_weighted",
+    "dtw_linear",
+    "dtw_arow"
+  ],
+  "conditions": [
+    [
+      "clean",
+      0
+    ],
+    [
+      "random",
+      50
+    ],
+    [
+      "block",
+      50
+    ],
+    [
+      "intermittent",
+      50
+    ],
+    [
+      "value_dependent",
+      50
+    ]
+  ],
+  "repeats": 3,
+  "threads": 2,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+  "memory_definition": "absolute lifetime peak resident memory per fresh worker, includes imports, data, fit, JIT/cache and inference; not isolated model or inference-only memory",
+  "timing_definition": "full validation batch, observed-only preprocessing plus prediction, warmed up, mask generation excluded"
+}

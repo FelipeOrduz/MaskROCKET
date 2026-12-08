@@ -1,0 +1,39 @@
+{
+  "script_version": "1.0",
+  "config_sha256": "ee7462737550f0bc333ccb42f98d10c75a201515a0e46521af2e8d1069a3e481",
+  "candidate_freeze_sha256": "2e607f05ce644cc99444e981ea7c82723f059ac25e6d0a3f02053748a3cca68e",
+  "efficiency_verified": true,
+  "issues": [],
+  "development_datasets": 24,
+  "development_train_read_this_run": 13813,
+  "sampled_validation_series": 556,
+  "confirmatory_series_read": 0,
+  "test_series_read": 0,
+  "timing_rows": 2400,
+  "exact_gap_feature_parity": true,
+  "latency": [
+    {
+      "batch_mode": "single",
+      "n_dataset_conditions": 96,
+      "median_paired_latency_ratio": 2.4093821914587625,
+      "median_official_batch_ms": 0.7718,
+      "median_maskrocket_batch_ms": 1.94475
+    },
+    {
+      "batch_mode": "batch",
+      "n_dataset_conditions": 96,
+      "median_paired_latency_ratio": 6.349600410867432,
+      "median_official_batch_ms": 2.49925,
+      "median_maskrocket_batch_ms": 16.192500000000003
+    }
+  ],
+  "peak_memory_measured": false,
+  "feature_output_bytes_per_series": 4032,
+  "output_sha256": {
+    "efficiency_config.json": "ee7462737550f0bc333ccb42f98d10c75a201515a0e46521af2e8d1069a3e481",
+    "timing_repeats.csv": "a77916ea6913eab200b0d602468975df3281053b1c15b2e55f0ed7d162605d81",
+    "timing_by_dataset.csv": "da1faee7a8b66a90c2bb9e6dd3ec5f0c696a3fe9b51d78583a8cdefb51e7b72b",
+    "paired_latency.csv": "1114acea7ea753bd847a5f636200ed846fbc712b50736f49f79f492b91aec047",
+    "latency_global.csv": "b16a2f5b65cb57f8b6675d52e53cdfd650e4a69550fa32cf09a353d5978063a4"
+  }
+}

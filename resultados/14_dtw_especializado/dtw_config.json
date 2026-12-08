@@ -1,0 +1,264 @@
+{
+  "version": "1.0",
+  "script_sha256": "3fbd97dd07bb72829cf880057738f560aabe8b3b0d99482bb554d696e257af76",
+  "candidate_freeze_sha256": "2e607f05ce644cc99444e981ea7c82723f059ac25e6d0a3f02053748a3cca68e",
+  "stage13_summary_sha256": "995f45aa2a7bce3c004e442d11d7ad422b7f0c283c27e5a6e49aa572ae2466ac",
+  "source": "https://github.com/aras-y/DTW_with_missing_values/blob/master/dtw_missing/dtw_missing.py",
+  "python": "3.12.10",
+  "numba": "0.63.1",
+  "numpy": "2.3.5",
+  "threads": 2,
+  "cell_cap": 50000000,
+  "selection": [
+    {
+      "dataset": "ACSF1",
+      "n_fit": 80,
+      "n_validation": 20,
+      "series_length": 1460,
+      "dp_cells_per_condition": 3410560000,
+      "selected": false
+    },
+    {
+      "dataset": "ArrowHead",
+      "n_fit": 28,
+      "n_validation": 8,
+      "series_length": 251,
+      "dp_cells_per_condition": 14112224,
+      "selected": true
+    },
+    {
+      "dataset": "BME",
+      "n_fit": 24,
+      "n_validation": 6,
+      "series_length": 128,
+      "dp_cells_per_condition": 2359296,
+      "selected": true
+    },
+    {
+      "dataset": "BeetleFly",
+      "n_fit": 16,
+      "n_validation": 4,
+      "series_length": 512,
+      "dp_cells_per_condition": 16777216,
+      "selected": true
+    },
+    {
+      "dataset": "BirdChicken",
+      "n_fit": 16,
+      "n_validation": 4,
+      "series_length": 512,
+      "dp_cells_per_condition": 16777216,
+      "selected": true
+    },
+    {
+      "dataset": "CBF",
+      "n_fit": 24,
+      "n_validation": 6,
+      "series_length": 128,
+      "dp_cells_per_condition": 2359296,
+      "selected": true
+    },
+    {
+      "dataset": "ChlorineConcentration",
+      "n_fit": 373,
+      "n_validation": 94,
+      "series_length": 166,
+      "dp_cells_per_condition": 966168472,
+      "selected": false
+    },
+    {
+      "dataset": "Coffee",
+      "n_fit": 22,
+      "n_validation": 6,
+      "series_length": 286,
+      "dp_cells_per_condition": 10797072,
+      "selected": true
+    },
+    {
+      "dataset": "EOGHorizontalSignal",
+      "n_fit": 289,
+      "n_validation": 73,
+      "series_length": 1250,
+      "dp_cells_per_condition": 32964062500,
+      "selected": false
+    },
+    {
+      "dataset": "EOGVerticalSignal",
+      "n_fit": 289,
+      "n_validation": 73,
+      "series_length": 1250,
+      "dp_cells_per_condition": 32964062500,
+      "selected": false
+    },
+    {
+      "dataset": "Earthquakes",
+      "n_fit": 257,
+      "n_validation": 65,
+      "series_length": 512,
+      "dp_cells_per_condition": 4379115520,
+      "selected": false
+    },
+    {
+      "dataset": "Fish",
+      "n_fit": 140,
+      "n_validation": 35,
+      "series_length": 463,
+      "dp_cells_per_condition": 1050408100,
+      "selected": false
+    },
+    {
+      "dataset": "FordA",
+      "n_fit": 2880,
+      "n_validation": 721,
+      "series_length": 500,
+      "dp_cells_per_condition": 519120000000,
+      "selected": false
+    },
+    {
+      "dataset": "FordB",
+      "n_fit": 2908,
+      "n_validation": 728,
+      "series_length": 500,
+      "dp_cells_per_condition": 529256000000,
+      "selected": false
+    },
+    {
+      "dataset": "HandOutlines",
+      "n_fit": 800,
+      "n_validation": 200,
+      "series_length": 2709,
+      "dp_cells_per_condition": 1174188960000,
+      "selected": false
+    },
+    {
+      "dataset": "Haptics",
+      "n_fit": 124,
+      "n_validation": 31,
+      "series_length": 1092,
+      "dp_cells_per_condition": 4583831616,
+      "selected": false
+    },
+    {
+      "dataset": "MedicalImages",
+      "n_fit": 304,
+      "n_validation": 77,
+      "series_length": 99,
+      "dp_cells_per_condition": 229421808,
+      "selected": false
+    },
+    {
+      "dataset": "OSULeaf",
+      "n_fit": 160,
+      "n_validation": 40,
+      "series_length": 427,
+      "dp_cells_per_condition": 1166905600,
+      "selected": false
+    },
+    {
+      "dataset": "Plane",
+      "n_fit": 84,
+      "n_validation": 21,
+      "series_length": 144,
+      "dp_cells_per_condition": 36578304,
+      "selected": true
+    },
+    {
+      "dataset": "Rock",
+      "n_fit": 16,
+      "n_validation": 4,
+      "series_length": 2844,
+      "dp_cells_per_condition": 517653504,
+      "selected": false
+    },
+    {
+      "dataset": "SmoothSubspace",
+      "n_fit": 120,
+      "n_validation": 30,
+      "series_length": 15,
+      "dp_cells_per_condition": 810000,
+      "selected": true
+    },
+    {
+      "dataset": "Strawberry",
+      "n_fit": 490,
+      "n_validation": 123,
+      "series_length": 235,
+      "dp_cells_per_condition": 3328410750,
+      "selected": false
+    },
+    {
+      "dataset": "TwoPatterns",
+      "n_fit": 800,
+      "n_validation": 200,
+      "series_length": 128,
+      "dp_cells_per_condition": 2621440000,
+      "selected": false
+    },
+    {
+      "dataset": "Wafer",
+      "n_fit": 800,
+      "n_validation": 200,
+      "series_length": 152,
+      "dp_cells_per_condition": 3696640000,
+      "selected": false
+    }
+  ],
+  "fold": 0,
+  "replicate": 0,
+  "conditions": [
+    [
+      "clean",
+      0
+    ],
+    [
+      "random",
+      20
+    ],
+    [
+      "random",
+      50
+    ],
+    [
+      "random",
+      80
+    ],
+    [
+      "block",
+      20
+    ],
+    [
+      "block",
+      50
+    ],
+    [
+      "block",
+      80
+    ],
+    [
+      "intermittent",
+      20
+    ],
+    [
+      "intermittent",
+      50
+    ],
+    [
+      "intermittent",
+      80
+    ],
+    [
+      "value_dependent",
+      20
+    ],
+    [
+      "value_dependent",
+      50
+    ],
+    [
+      "value_dependent",
+      80
+    ]
+  ],
+  "method": "1NN, unrestricted full grid, first original TRAIN index breaks ties, squared Euclidean cost, clean training; DTW-AROW full missing restrictions and proportion adjustment; independent implementation",
+  "scope": "development workload subset only, no claim of full benchmark or official-package parity"
+}

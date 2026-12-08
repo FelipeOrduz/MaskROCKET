@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "script_sha256": "53b4aa1237cc3be61a2ed5a506714c4e64d64333a7666704a01983e74e6e38a9",
+  "imports_sha256": {
+    "codigo3.py": "1406f398540f9fe1290006d9784f0b87d38b045e52900e2a5fb56ac4a7069330",
+    "codigo5.py": "c97af69137d4a5b7c0f59bf6c49bf58eff2256b0c95627e86f053c8eb831e2ef",
+    "codigo6.py": "a350ac97a61d785d716b76499303028f3a29a4778242bea0640d502763467e82",
+    "codigo8.py": "55933f0da3f6972537ddb48dd33312b15b12ae33297c3b92add0fb9b93d9e9a1",
+    "codigo9.py": "b4e7e05e2ab2e5102767ccf72c95c01b9d65ed431c6b48ca5f0befee3f33203f"
+  },
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "stage09_sha256": "0c9fbfe98c860e0c34e3fe1592eb3880b7d5f657b651fd6ff1717d82f1c952b9",
+  "stage06_sha256": "5d367ec84eb727b31aa083fe5d204b58429c97ae2313dbc0e42e7bd979076a40",
+  "protocol_sha256": "266aea571b7f4dcec5196d00d5d7453e13612c498e5e4a2f7db1c8061404209c",
+  "seed": 2026,
+  "rates": [
+    20,
+    50,
+    80
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "replicate": 0,
+  "methods": [
+    "official_linear",
+    "support_valid",
+    "support_weighted",
+    "gap_weighted"
+  ],
+  "features": 1008,
+  "alpha": 1.0,
+  "python": "3.12.10",
+  "aeon": "1.4.0",
+  "numpy": "2.3.5",
+  "numba": "0.63.1",
+  "sklearn": "1.7.2",
+  "jobs": 2,
+  "padding": "official parity; support normalized over in-domain taps only; when one sign structurally absent use observed fraction; gap outside domain=0",
+  "training": "official clean TRAIN fold fit; common scaler and ridge",
+  "selection": "development Macro-F1 mean over 12 conditions; simple support_valid preferred if within 0.005 of best, otherwise best of weighted candidates; no further tuning on confirmatory",
+  "purpose": "transfer validation, not final performance or latency benchmark"
+}

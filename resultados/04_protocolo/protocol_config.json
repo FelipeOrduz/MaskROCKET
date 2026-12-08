@@ -1,0 +1,43 @@
+{
+  "seed": 2026,
+  "development_datasets": 24,
+  "confirmatory_datasets": 88,
+  "development_cv_folds": 5,
+  "selection_trials": 20000,
+  "selection_features": [
+    "series_length",
+    "n_train",
+    "n_classes",
+    "imbalance_ratio",
+    "lag1_autocorrelation_median",
+    "normalized_roughness_median"
+  ],
+  "selection_objective": "mean squared deviation of marginal normalized midranks and four rank-bin frequencies versus all 112 datasets",
+  "development_group_eligibility": "every member has at least five TRAIN observations per class",
+  "family_policy": "conservative task-name groups; not exhaustive provenance verification",
+  "test_policy": "official TEST for confirmatory evaluation only after method and hyperparameters are frozen; development uses official TRAIN folds only",
+  "fold_policy": "validation_fold 0..4; train on the other four folds; all transforms fitted on fold training only; masks generated after splitting; refit on full official TRAIN for final evaluation",
+  "singleton_policy": "retain in confirmation; use frozen hyperparameters, no mandatory per-dataset stratified CV",
+  "method_status": "operator, mask generators, and classifier hyperparameters not yet frozen; freeze in subsequent development stages before any confirmatory results",
+  "families": {
+    "ford": "FordA FordB",
+    "gunpoint": "GunPoint GunPointAgeSpan GunPointMaleVersusFemale GunPointOldVersusYoung",
+    "uwave": "UWaveGestureLibraryAll UWaveGestureLibraryX UWaveGestureLibraryY UWaveGestureLibraryZ",
+    "cricket": "CricketX CricketY CricketZ",
+    "freezer": "FreezerRegularTrain FreezerSmallTrain",
+    "mixed_shapes": "MixedShapesRegularTrain MixedShapesSmallTrain",
+    "insect_epg": "InsectEPGRegularTrain InsectEPGSmallTrain",
+    "phalanx": "DistalPhalanxOutlineCorrect DistalPhalanxOutlineAgeGroup DistalPhalanxTW MiddlePhalanxOutlineCorrect MiddlePhalanxOutlineAgeGroup MiddlePhalanxTW ProximalPhalanxOutlineCorrect ProximalPhalanxOutlineAgeGroup ProximalPhalanxTW PhalangesOutlinesCorrect",
+    "face": "FaceAll FaceFour FacesUCR",
+    "ecg": "ECG200 ECG5000 ECGFiveDays TwoLeadECG CinCECGTorso NonInvasiveFetalECGThorax1 NonInvasiveFetalECGThorax2",
+    "eog": "EOGHorizontalSignal EOGVerticalSignal",
+    "pig_pressure": "PigAirwayPressure PigArtPressure PigCVP",
+    "semg": "SemgHandGenderCh2 SemgHandMovementCh2 SemgHandSubjectCh2",
+    "sony_aibo": "SonyAIBORobotSurface1 SonyAIBORobotSurface2",
+    "toe": "ToeSegmentation1 ToeSegmentation2",
+    "worms": "Worms WormsTwoClass",
+    "lightning": "Lightning2 Lightning7",
+    "appliances": "LargeKitchenAppliances SmallKitchenAppliances RefrigerationDevices ScreenType ElectricDevices",
+    "words": "FiftyWords WordSynonyms"
+  }
+}

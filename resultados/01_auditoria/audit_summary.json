@@ -1,0 +1,12 @@
+{
+  "archive": "Univariate2018_ts.zip",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "discovered": 128,
+  "eligible": 113,
+  "excluded": 15,
+  "errors": 0,
+  "expected_original_datasets": 128,
+  "reference_benchmark_count": 112,
+  "ready_for_reference_list_verification": true
+}

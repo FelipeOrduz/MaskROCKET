@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "script_sha256": "55933f0da3f6972537ddb48dd33312b15b12ae33297c3b92add0fb9b93d9e9a1",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "protocol_sha256": "266aea571b7f4dcec5196d00d5d7453e13612c498e5e4a2f7db1c8061404209c",
+  "pilot_summary_sha256": "5d367ec84eb727b31aa083fe5d204b58429c97ae2313dbc0e42e7bd979076a40",
+  "operator_summary_sha256": "7cb7fafb9c8c458e6db8c843a89db864910c48bc693e97907506657a158ce555",
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "numba": "0.63.1",
+  "sklearn": "1.7.2",
+  "jobs": 2,
+  "seed": 2026,
+  "fold": 0,
+  "replicate": 0,
+  "rates": [
+    20,
+    50,
+    80
+  ],
+  "mechanisms": [
+    "random",
+    "block",
+    "intermittent",
+    "value_dependent"
+  ],
+  "methods": [
+    "linear_all",
+    "linear_valid",
+    "linear_weighted",
+    "balanced_valid",
+    "balanced_weighted"
+  ],
+  "alpha": 1.0,
+  "kernels": 84,
+  "quantiles": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "dilations": "unique(1, round(sqrt(max)), max); max=(length-1)//8",
+  "padding": "none",
+  "bias_fit": "up to 32 fitting series x 32 windows per dilation",
+  "fallback": "clean fitting feature mean",
+  "training": "one clean fitted scaler and classifier shared by all variants",
+  "timing": "shared five-method extraction only; not per-method latency",
+  "purpose": "exploratory paired PPV ablation, not official MiniROCKET reproduction or confirmatory test"
+}

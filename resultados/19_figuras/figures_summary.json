@@ -1,0 +1,64 @@
+{
+  "stage": "Publication outputs; no fitting, inference or new tests",
+  "verified": true,
+  "source_manifest": "8641cf3e24f0c5a2bdf5fd76453c5a02e7a7e37f7a94ed0708a6dd2f554d4a74",
+  "models_fitted": 0,
+  "series_read": 0,
+  "figures": 7,
+  "tables": 8,
+  "primary": {
+    "mean_delta": 0.03693196894812053,
+    "median_delta": 0.027020557537721757,
+    "wins": 68,
+    "ties": 0,
+    "losses": 20,
+    "dataset_bootstrap_ci95": [
+      0.026102933684023066,
+      0.04877159899991589
+    ],
+    "dataset_signflip_p": 9.99990000099999e-06,
+    "family_count": 47,
+    "family_cluster_bootstrap_ci95": [
+      0.022577174205384194,
+      0.05623601460498547
+    ],
+    "family_signflip_p": 9.99990000099999e-06
+  },
+  "output_sha256": {
+    "fig01_robustness_curves.pdf": "88701d90a8e2c21c67afefc4bfa655ef9d8a35379280f5280f6fec1f25fe806e",
+    "fig01_robustness_curves.svg": "9cc25f68bd302792a3afc4f0dff4ce4148a0949b478236dd0945ef045eae066d",
+    "fig01_robustness_curves.png": "739f99ab8dcbac5dc13d36ac063f16cbf94cf1137897e62a589dfdfb93cadadf",
+    "table01_confirmatory_ranking.csv": "c33743b8ab1e9541ed84d820ac30cfb1828ed1e632ee8f1ee2f644622f554f4c",
+    "fig02_confirmatory_ranking.pdf": "a30d404e306d7b1e80b45c52aec5bd0f3ea15bc0b550fa650e33b76024112345",
+    "fig02_confirmatory_ranking.svg": "0fa316456ce1359e65c846473c820ce2f2dec15a6aeb33ef4d3e1d619b786dff",
+    "fig02_confirmatory_ranking.png": "7bd4b8d31d702fc1169aaf94470ef23b997448ade20d8b61fd1ee8c36723c876",
+    "fig03_paired_forest.pdf": "1961b2aeb9ab8bfb82c6b9afb0dfadfc99a5472b237430e310b9c054a25ad0ec",
+    "fig03_paired_forest.svg": "bfd09a7d092ba5d15b522d152db1fa76f83981d65c2437c217f40495a6f6e957",
+    "fig03_paired_forest.png": "025ed4bd8eed7c355ab55a70af457ce23baa543c07555e7b44f5a5d770decca8",
+    "table02_paired_methods.csv": "3bae6df6926e969f693a172d4f6d2beaa3075d92c67015c95b348a901a7df86a",
+    "fig04_condition_effects.pdf": "10dc79263c65fe28b78a58b70f952178d4ab61c971b3d4c92944fda6a6587eb3",
+    "fig04_condition_effects.svg": "9d0df85702a8041a0a4d80b5682a1829ab1d84997ed7a37cec7cfe18c6ac0fa1",
+    "fig04_condition_effects.png": "ee9f154669ea85d6bcbfe8a633dffebeeef3beb83fe8fc7f8b809277439ba1bc",
+    "table03_condition_statistics.csv": "6230b2e9218b3a3c896252a1069997ff76a05544cc7e8b9594b5cb2f37c9798b",
+    "fig05_dataset_effects.pdf": "8180e707113c2550518ff4519f7325283b35f8598b1e32884accdf17565e7db7",
+    "fig05_dataset_effects.svg": "96ccb1cb7c53d6888c85fb4743fbf39426edb49318e78652ff8b57e32dd47d1f",
+    "fig05_dataset_effects.png": "4d0f71d08b2fe0b1710993ce8a60428289b2e5a5dc898408c135185e829a708f",
+    "table04_dataset_effects.csv": "761d5144938174c867605aaf9220fb0157cee1bf34a542ded2b9789f6f003f1c",
+    "fig06_descriptor_correlations.pdf": "d0102c72860dfda4acfff9cf555df5277c6ebf9ccb2ec91b73fe903b4bf1aa08",
+    "fig06_descriptor_correlations.svg": "eb422092366bed5962728e13980988aa04bce4d43d4a73ea878e78fc13361e86",
+    "fig06_descriptor_correlations.png": "d058e0738087638b797d4b7936e7bc1110a1783eac65571148a0316e45b00a97",
+    "table05_descriptor_correlations.csv": "355a52d7df5735c0f3cad85155db2cf856f74a0528825adc64dd9d23b232d03b",
+    "table06_matched_efficiency_50pct.csv": "f3b05586db7cf97c6dc50c4f40033e9ef983678dcf65a1b9db3ae19b547b173f",
+    "fig07_matched_accuracy_latency.pdf": "f8780c5e864a9684f2a08d12ed7335f47743674bd301541ed5da0dcd5b92a3cb",
+    "fig07_matched_accuracy_latency.svg": "9c31bc2c0afea52d1b2cc77503d6653d20c93e253937994c73ae4f7b80fd9550",
+    "fig07_matched_accuracy_latency.png": "113c071cb57982fc85806affd71f23dc51d49068bb0cd74e86ee9e3b8e95d743",
+    "table07_confirmatory_conditions.csv": "25e44f273573d9617fee39e3a3f667107a70bec8cf85251a133430f173234a31",
+    "table08_specialist_subset.csv": "1a007273ffbfa94acda336d874e2b8677272469223ab90bf13746c8ba7d19506"
+  },
+  "notes": [
+    "Main figures: confirmatory 88 datasets.",
+    "Efficiency figure: matched eight development datasets at 50% missingness; not a confirmatory efficiency result.",
+    "Forest intervals unadjusted; colors use family Holm-adjusted p-values.",
+    "DTW-AROW independent reimplementation."
+  ]
+}

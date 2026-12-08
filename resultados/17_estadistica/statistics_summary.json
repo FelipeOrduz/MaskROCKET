@@ -1,0 +1,188 @@
+{
+  "stage": "secondary post-confirmatory analysis; primary stage16 unchanged",
+  "verified": true,
+  "source_manifest": "8641cf3e24f0c5a2bdf5fd76453c5a02e7a7e37f7a94ed0708a6dd2f554d4a74",
+  "primary": {
+    "mean_delta": 0.03693196894812053,
+    "median_delta": 0.027020557537721757,
+    "wins": 68,
+    "ties": 0,
+    "losses": 20,
+    "dataset_bootstrap_ci95": [
+      0.026102933684023066,
+      0.04877159899991589
+    ],
+    "dataset_signflip_p": 9.99990000099999e-06,
+    "family_count": 47,
+    "family_cluster_bootstrap_ci95": [
+      0.022577174205384194,
+      0.05623601460498547
+    ],
+    "family_signflip_p": 9.99990000099999e-06
+  },
+  "paired_methods": [
+    {
+      "comparator": "official_linear",
+      "n_datasets": 88,
+      "n_families": 47,
+      "mean_delta": 0.036931968948120536,
+      "median_delta": 0.027020557537721757,
+      "wins": 68,
+      "ties": 0,
+      "losses": 20,
+      "ci_low": 0.026102933684023073,
+      "ci_high": 0.04877159899991589,
+      "family_ci_low": 0.02257717420538419,
+      "family_ci_high": 0.05623601460498547,
+      "p_dataset": 9.99990000099999e-06,
+      "p_family": 9.99990000099999e-06,
+      "p_dataset_holm_7": 6.999930000699993e-05,
+      "p_family_holm_7": 6.999930000699993e-05
+    },
+    {
+      "comparator": "support_valid",
+      "n_datasets": 88,
+      "n_families": 47,
+      "mean_delta": 0.004180546934463783,
+      "median_delta": 0.00424692243837782,
+      "wins": 56,
+      "ties": 0,
+      "losses": 32,
+      "ci_low": 0.0009395409511658698,
+      "ci_high": 0.00751020942669816,
+      "family_ci_low": 0.0009782321439472466,
+      "family_ci_high": 0.007843076628769008,
+      "p_dataset": 0.016009839901600983,
+      "p_family": 0.015359846401535985,
+      "p_dataset_holm_7": 0.048029519704802945,
+      "p_family_holm_7": 0.06143938560614394
+    },
+    {
+      "comparator": "support_weighted",
+      "n_datasets": 88,
+      "n_families": 47,
+      "mean_delta": 0.007407076096379301,
+      "median_delta": 0.005665488468043267,
+      "wins": 57,
+      "ties": 0,
+      "losses": 31,
+      "ci_low": 0.003949906525664409,
+      "ci_high": 0.011027354572639547,
+      "family_ci_low": 0.003685739646348008,
+      "family_ci_high": 0.01161800462211194,
+      "p_dataset": 4.999950000499995e-05,
+      "p_family": 0.00037999620003799963,
+      "p_dataset_holm_7": 0.00024999750002499977,
+      "p_family_holm_7": 0.0018999810001899982
+    },
+    {
+      "comparator": "rocket_1000_linear",
+      "n_datasets": 88,
+      "n_families": 47,
+      "mean_delta": -0.0008900390524269494,
+      "median_delta": -0.01837309525707226,
+      "wins": 38,
+      "ties": 0,
+      "losses": 50,
+      "ci_low": -0.01972728936389703,
+      "ci_high": 0.01954547080888996,
+      "family_ci_low": -0.026852785361556452,
+      "family_ci_high": 0.031664005654955106,
+      "p_dataset": 0.929370706292937,
+      "p_family": 0.954510454895451,
+      "p_dataset_holm_7": 0.929370706292937,
+      "p_family_holm_7": 0.954510454895451
+    },
+    {
+      "comparator": "minirocket_9996_linear",
+      "n_datasets": 88,
+      "n_families": 47,
+      "mean_delta": 0.009020199433723411,
+      "median_delta": 0.00420771506662454,
+      "wins": 46,
+      "ties": 0,
+      "losses": 42,
+      "ci_low": -0.005596052990458012,
+      "ci_high": 0.02421381220082646,
+      "family_ci_low": -0.010701757473303387,
+      "family_ci_high": 0.03217455901228445,
+      "p_dataset": 0.24196758032419677,
+      "p_family": 0.4081359186408136,
+      "p_dataset_holm_7": 0.48393516064839354,
+      "p_family_holm_7": 0.8162718372816272
+    },
+    {
+      "comparator": "multirocket_1008_linear",
+      "n_datasets": 88,
+      "n_families": 47,
+      "mean_delta": 0.039551822519675095,
+      "median_delta": 0.015807009900619118,
+      "wins": 48,
+      "ties": 0,
+      "losses": 40,
+      "ci_low": 0.015181075675441243,
+      "ci_high": 0.06600165818529176,
+      "family_ci_low": 0.003919143501902791,
+      "family_ci_high": 0.08580843911506783,
+      "p_dataset": 0.0023199768002319975,
+      "p_family": 0.03840961590384096,
+      "p_dataset_holm_7": 0.00927990720092799,
+      "p_family_holm_7": 0.11522884771152289
+    },
+    {
+      "comparator": "catch24_linear",
+      "n_datasets": 88,
+      "n_families": 47,
+      "mean_delta": 0.06923693297764194,
+      "median_delta": 0.0554199769464801,
+      "wins": 67,
+      "ties": 0,
+      "losses": 21,
+      "ci_low": 0.04834092218609574,
+      "ci_high": 0.09118133473062788,
+      "family_ci_low": 0.039959001156976176,
+      "family_ci_high": 0.10660891326276802,
+      "p_dataset": 9.99990000099999e-06,
+      "p_family": 9.99990000099999e-06,
+      "p_dataset_holm_7": 6.999930000699993e-05,
+      "p_family_holm_7": 6.999930000699993e-05
+    }
+  ],
+  "family_leave_out_range": [
+    0.03058253982708788,
+    0.04029698357590744
+  ],
+  "recovery_logs": {
+    "variance_recovery.jsonl": {
+      "sha256": "131ec1b5da162313cc8ca4f9b2810bc06b5047273d17f6b604007b921d6f7175",
+      "event_counts": {
+        "low_variance_accepted": 9,
+        "resume": 2,
+        "interrupted": 1,
+        "completed": 1
+      },
+      "affected_datasets": [
+        "MoteStrain"
+      ],
+      "prediction_differences": 0
+    },
+    "gap_parity_recovery.jsonl": {
+      "sha256": "be06b97cda555561b95a3cf623832eb4aef676c61a722a769d2653440a5a73f9",
+      "event_counts": {
+        "resume": 1,
+        "reference_gap_used": 1,
+        "completed": 1
+      },
+      "affected_datasets": [
+        "Yoga"
+      ],
+      "prediction_differences": 0
+    }
+  },
+  "output_sha256": {
+    "paired_methods.csv": "c1ae82aede0a32dbdb9568496973a4e04d09111040346575ba308e59fc52f970",
+    "paired_conditions.csv": "51cb5c61ef11716a93474c48c78a23872c7818816f43e02ae2601678a46d431d",
+    "family_sensitivity.csv": "680a6284848338dfeaca459c2c7f32c2ca266a22fd66c9e74fb3046afd99c71a",
+    "dataset_deltas.csv": "a768a50ac7d2b8cb983e9a16a37250e60c77d4176862f86cedf23a0f7c797545"
+  }
+}

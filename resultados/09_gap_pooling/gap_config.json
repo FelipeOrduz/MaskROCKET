@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "script_sha256": "b4e7e05e2ab2e5102767ccf72c95c01b9d65ed431c6b48ca5f0befee3f33203f",
+  "previous_sha256": "84935476b61b73a14b2ba8925a4f84d4f14f82ccb74312304809f81303edbef5",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "protocol_sha256": "266aea571b7f4dcec5196d00d5d7453e13612c498e5e4a2f7db1c8061404209c",
+  "seed": 2026,
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "replicate": 0,
+  "rates": [
+    20,
+    50,
+    80
+  ],
+  "mechanisms": [
+    "random",
+    "block",
+    "intermittent",
+    "value_dependent"
+  ],
+  "methods": [
+    "linear_all",
+    "linear_valid",
+    "linear_weighted",
+    "balanced_valid",
+    "balanced_weighted",
+    "gap_weighted",
+    "gap_support_weighted"
+  ],
+  "alpha": 1.0,
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "numba": "0.63.1",
+  "sklearn": "1.7.2",
+  "jobs": 2,
+  "training": "clean fitting rows only; shared stage 08 thresholds, scaler and ridge",
+  "gap": "interior bracket distance product; edge squared distance; observed zero; g=1/(1+sum(w^2*u)/(18*d^2))",
+  "candidates": "fixed g and g*q; no search over lambda",
+  "purpose": "exploratory 5-fold development; fold 0 previously examined; no confirmatory inference"
+}

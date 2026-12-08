@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "script_sha256": "a350ac97a61d785d716b76499303028f3a29a4778242bea0640d502763467e82",
+  "reader_sha256": "1406f398540f9fe1290006d9784f0b87d38b045e52900e2a5fb56ac4a7069330",
+  "mask_script_sha256": "c97af69137d4a5b7c0f59bf6c49bf58eff2256b0c95627e86f053c8eb831e2ef",
+  "protocol_sha256": "266aea571b7f4dcec5196d00d5d7453e13612c498e5e4a2f7db1c8061404209c",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "aeon": "1.4.0",
+    "numpy": "2.3.5",
+    "sklearn": "1.7.2",
+    "numba": "0.63.1",
+    "scipy": "1.17.1",
+    "jobs": 2
+  },
+  "seed": 2026,
+  "validation_fold": 0,
+  "replicate": 0,
+  "rates_pct": [
+    20,
+    50,
+    80
+  ],
+  "mechanisms": [
+    "random",
+    "block",
+    "intermittent",
+    "value_dependent"
+  ],
+  "imputers": [
+    "zero",
+    "observed_mean",
+    "linear"
+  ],
+  "n_features": 1008,
+  "alpha": 1.0,
+  "scaling": "StandardScaler(with_mean=False) fitted only on clean fold training features",
+  "normalization": "none on raw series",
+  "training": "clean official TRAIN excluding validation fold 0",
+  "purpose": "exploratory pilot, not final benchmark"
+}

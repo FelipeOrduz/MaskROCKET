@@ -1,0 +1,37 @@
+{
+  "seed": 2026,
+  "seed_namespace": "maskrocket-v1",
+  "rates_pct": [
+    0,
+    5,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80
+  ],
+  "mechanisms": [
+    "random",
+    "block",
+    "intermittent",
+    "value_dependent"
+  ],
+  "replicates": 2,
+  "audit_cap_per_dataset": 32,
+  "selection": "uniform sample without replacement of original TRAIN indices; diagnostic only",
+  "rate_rounding": "nearest integer, half up; retain at least one observed sample",
+  "mask_policy": "nested within mechanism and replicate; same original dataset, partition, index, replicate and mechanism yields same ordering",
+  "zero_rate_policy": "identical clean mask repeated for each mechanism and replicate; not independent observations",
+  "block_policy": "expand from uniformly random anchor; contiguous, not uniform block placement",
+  "intermittent_policy": "up to four disjoint strata with contiguous growing losses, which may merge",
+  "value_dependent_policy": "weighted sampling without replacement, weights 0.1 + absolute population-standardized amplitude; complete signal used only for synthetic mask generation",
+  "dilation_policy": "powers of two plus maximum feasible dilation; diagnostic, not exact MiniROCKET schedule",
+  "padding_policy": "valid unpadded windows only; padding handling reserved for operator implementation",
+  "kernel_policy": "all 84 length-9 kernels with three +2 and six -1 taps",
+  "aggregation": "pool windows within dataset/dilation, average dilations equally within dataset, then datasets equally",
+  "support_definition": "q = 0.5/(1/n_positive + 1/n_negative) if both positive; else zero",
+  "imbalance_definition": "raw observed weight sum != 0 (includes invalid nonempty windows); structural diagnostic, not measured feature error"
+}

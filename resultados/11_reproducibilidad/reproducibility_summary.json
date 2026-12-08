@@ -1,0 +1,31 @@
+{
+  "script_version": "1.0",
+  "config_sha256": "44f0bf0f62fccf12e04e047a553ececdb26a6a622d24cdc91c62f53010503064",
+  "reproducibility_verified": true,
+  "issues": [],
+  "fold0_comparisons": 312,
+  "affected_datasets": [
+    "FordA",
+    "FordB",
+    "HandOutlines",
+    "TwoPatterns",
+    "Wafer"
+  ],
+  "differing_rows": 17,
+  "max_original_macro_f1_delta": 0.010341358203200257,
+  "replay_rows": 65,
+  "stage06_replay_mismatches": 0,
+  "stage10_replay_mismatches": 0,
+  "same_features_different_predictions_rows": 18,
+  "development_train_read": 10237,
+  "confirmatory_series_read": 0,
+  "test_series_read": 0,
+  "candidate": "gap_weighted",
+  "candidate_frozen": true,
+  "output_sha256": {
+    "audit_config.json": "44f0bf0f62fccf12e04e047a553ececdb26a6a622d24cdc91c62f53010503064",
+    "fold0_comparison.csv": "ff67687f0e685a47ab25155d2969dd8132afb3e744775830631319a593996269",
+    "replay_diagnostics.csv": "a0478695954704c816a07b003f14a7543a33b29155b75c6d26c329d9e8ae736f",
+    "candidate_freeze.json": "2e607f05ce644cc99444e981ea7c82723f059ac25e6d0a3f02053748a3cca68e"
+  }
+}

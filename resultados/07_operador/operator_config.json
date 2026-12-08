@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "script_sha256": "14214f80db22d4123c18738e03d4a9d616b250aa4c384905ec4eeb093a691b38",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "protocol_sha256": "266aea571b7f4dcec5196d00d5d7453e13612c498e5e4a2f7db1c8061404209c",
+  "pilot_summary_sha256": "5d367ec84eb727b31aa083fe5d204b58429c97ae2313dbc0e42e7bd979076a40",
+  "mask_audit_sha256": "c5a1746afa3ac4c900b3aa6739475b82c37a96a9c3f5b092714254e22bb0c9bb",
+  "numpy": "2.3.5",
+  "python": "3.12.10",
+  "rates_pct": [
+    20,
+    50,
+    80
+  ],
+  "replicates": 2,
+  "window_cap_per_series_dilation": 24,
+  "mechanisms": [
+    "random",
+    "block",
+    "intermittent",
+    "value_dependent"
+  ],
+  "methods": [
+    "zero",
+    "observed_mean",
+    "linear",
+    "partial",
+    "balanced"
+  ],
+  "normalization": "Diagnostic residual divided by complete-series population SD; not an input to operator or imputer",
+  "padding": "none; diagnostic dilations from stage 05",
+  "comparison": "common valid support only; all 84 kernels; sample positions shared across masks and methods",
+  "aggregation": "pool within dataset/dilation, average available dilations then datasets equally; report support independently",
+  "purpose": "development diagnostic; not classifier performance"
+}

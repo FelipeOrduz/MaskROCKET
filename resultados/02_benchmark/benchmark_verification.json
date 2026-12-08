@@ -1,0 +1,45 @@
+{
+  "script_version": "2.1",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "reference_source": "https://github.com/aeon-toolkit/aeon/blob/main/aeon/datasets/tsc_datasets.py",
+  "reference_publication": "https://doi.org/10.1007/s10994-021-06057-9",
+  "reference_count": 112,
+  "local_eligible": 113,
+  "matched_eligible": 112,
+  "extra_eligible": [
+    "Fungi"
+  ],
+  "reference_not_eligible": [],
+  "archive_missing": [],
+  "archive_unexpected": [],
+  "singleton_class_datasets": [
+    "DiatomSizeReduction",
+    "FiftyWords",
+    "Phoneme"
+  ],
+  "datasets_without_fully_stratified_5fold": [
+    "Adiac",
+    "DiatomSizeReduction",
+    "ECG5000",
+    "FaceFour",
+    "FacesUCR",
+    "FiftyWords",
+    "InsectEPGSmallTrain",
+    "Mallat",
+    "OliveOil",
+    "Phoneme",
+    "PigAirwayPressure",
+    "PigArtPressure",
+    "PigCVP",
+    "Symbols",
+    "WordSynonyms"
+  ],
+  "cv_policy": "Benchmark membership is independent of CV feasibility; no test-set tuning.",
+  "issues": [],
+  "benchmark_verified": true,
+  "n_train": 56786,
+  "n_test": 124165,
+  "min_series_length": 15,
+  "max_series_length": 2844,
+  "benchmark_csv_sha256": "9bbbb2ef088cae5585c5540f5ce50b31a8fa7d82f9b8d52454f700eff5771abf"
+}

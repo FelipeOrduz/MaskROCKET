@@ -1,0 +1,67 @@
+{
+  "script_version": "1.0",
+  "config_sha256": "3feda3fbae85f2d6b47153b2db8aea9797114171a41dacf33e166c674b6792f3",
+  "candidate_freeze_sha256": "2e607f05ce644cc99444e981ea7c82723f059ac25e6d0a3f02053748a3cca68e",
+  "memory_verified": true,
+  "issues": [],
+  "n_datasets": 8,
+  "isolated_workers": 32,
+  "timing_rows": 480,
+  "confirmatory_series_read": 0,
+  "test_series_read": 0,
+  "peak_memory_scope": "absolute lifetime peak resident memory per fresh worker, includes imports, data, fit, JIT/cache and inference; not isolated model or inference-only memory",
+  "max_historical_metric_delta": 0.0,
+  "efficiency": [
+    {
+      "method": "official_linear",
+      "n_datasets": 8,
+      "n_missing_conditions": 32,
+      "median_batch_ms": 1.33615,
+      "median_ms_per_query": 0.18261041666666666,
+      "median_paired_latency_ratio_vs_maskrocket": 0.31175237463056266,
+      "median_peak_pipeline_mib": 200.8203125,
+      "max_peak_pipeline_mib": 202.3046875,
+      "median_paired_peak_ratio_vs_maskrocket": 0.9935572369388446
+    },
+    {
+      "method": "gap_weighted",
+      "n_datasets": 8,
+      "n_missing_conditions": 32,
+      "median_batch_ms": 4.846299999999999,
+      "median_ms_per_query": 0.6111833333333334,
+      "median_paired_latency_ratio_vs_maskrocket": 1.0,
+      "median_peak_pipeline_mib": 202.5,
+      "max_peak_pipeline_mib": 202.94921875,
+      "median_paired_peak_ratio_vs_maskrocket": 1.0
+    },
+    {
+      "method": "dtw_linear",
+      "n_datasets": 8,
+      "n_missing_conditions": 32,
+      "median_batch_ms": 17.97585,
+      "median_ms_per_query": 2.5344169642857146,
+      "median_paired_latency_ratio_vs_maskrocket": 2.891849778444183,
+      "median_peak_pipeline_mib": 187.08203125,
+      "max_peak_pipeline_mib": 187.62890625,
+      "median_paired_peak_ratio_vs_maskrocket": 0.9243884064795271
+    },
+    {
+      "method": "dtw_arow",
+      "n_datasets": 8,
+      "n_missing_conditions": 32,
+      "median_batch_ms": 9.5337,
+      "median_ms_per_query": 1.3473333333333333,
+      "median_paired_latency_ratio_vs_maskrocket": 1.5191884727881892,
+      "median_peak_pipeline_mib": 187.283203125,
+      "max_peak_pipeline_mib": 187.73828125,
+      "median_paired_peak_ratio_vs_maskrocket": 0.9248745832469562
+    }
+  ],
+  "output_sha256": {
+    "memory_config.json": "3feda3fbae85f2d6b47153b2db8aea9797114171a41dacf33e166c674b6792f3",
+    "timing_repeats.csv": "1598aa9d576a6c795344ad24c21eb86881f5e6968965bc0df7b6d6df7fa1fcb0",
+    "timing_by_dataset.csv": "9b971fe4429f0dad2f4c5880eadc54ec68ec7dce2b36d3ebfe5fbaab706a2a3e",
+    "process_memory.csv": "1004c1c1783e7a34e5c75c8f6fc20b764cdad42e5a3b9b8e0bf2d28dd2b698dd",
+    "efficiency_global.csv": "be7961035fe3b2d11f5e7755d2432dc69a7cb11be78885b91045c09a28f87d26"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "version": "1.1",
+  "script_sha256": "0e564adb2bae185582197410468fb0e6461eaa1cfbdf811390b9fba2e95af0c0",
+  "freeze_sha256": "2e607f05ce644cc99444e981ea7c82723f059ac25e6d0a3f02053748a3cca68e",
+  "stage12_summary_sha256": "ee8fa5bfec19cad05bdd2685088b270a6bf921dc4edd9be9478233ebe994c5f8",
+  "stage10_by_fold_sha256": "27daffc296c3b439061b07b713690ec5148668078566012d097825ae957f4c96",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "seed": 2026,
+  "threads": 2,
+  "fold": 0,
+  "replicate": 0,
+  "methods": [
+    "official_linear",
+    "gap_weighted",
+    "minirocket_9996_linear",
+    "rocket_1000_linear",
+    "multirocket_1008_linear",
+    "catch24_linear"
+  ],
+  "conditions": [
+    [
+      "clean",
+      0
+    ],
+    [
+      "random",
+      20
+    ],
+    [
+      "random",
+      50
+    ],
+    [
+      "random",
+      80
+    ],
+    [
+      "block",
+      20
+    ],
+    [
+      "block",
+      50
+    ],
+    [
+      "block",
+      80
+    ],
+    [
+      "intermittent",
+      20
+    ],
+    [
+      "intermittent",
+      50
+    ],
+    [
+      "intermittent",
+      80
+    ],
+    [
+      "value_dependent",
+      20
+    ],
+    [
+      "value_dependent",
+      50
+    ],
+    [
+      "value_dependent",
+      80
+    ]
+  ],
+  "training": "clean development TRAIN excluding validation fold 0",
+  "external_parameters": {
+    "minirocket_9996_linear": "MiniRocket(n_jobs=2, n_kernels=9996, random_state=2026)",
+    "rocket_1000_linear": "RocketClassifier(n_jobs=2, n_kernels=1000, random_state=2026)",
+    "multirocket_1008_linear": "MultiRocketClassifier(n_jobs=2, n_kernels=1008, random_state=2026)",
+    "catch24_linear": "Catch22Classifier(n_jobs=2, random_state=2026)"
+  },
+  "comparator_revision": "QUANT replaced by native Catch22 with catch24=True before stage-13 evaluation because PyTorch is not installed; resource-driven, not based on predictive results",
+  "python": "3.12.10",
+  "scope": "development-only resource-conscious comparison; no TEST or confirmatory data; native external classifier defaults except stated kernel budgets and seed/jobs"
+}

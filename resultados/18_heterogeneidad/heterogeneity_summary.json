@@ -1,0 +1,292 @@
+{
+  "stage": "exploratory post-confirmatory heterogeneity; primary and frozen algorithm unchanged",
+  "verified": true,
+  "source_manifest": "8641cf3e24f0c5a2bdf5fd76453c5a02e7a7e37f7a94ed0708a6dd2f554d4a74",
+  "n_datasets": 88,
+  "n_families": 47,
+  "models_fitted": 0,
+  "series_read": 0,
+  "primary_mean_delta": 0.0369319689481205,
+  "descriptors": [
+    "series_length",
+    "n_train",
+    "n_classes",
+    "imbalance_ratio",
+    "lag1_autocorrelation_median",
+    "normalized_roughness_median"
+  ],
+  "correlation_policy": "Spearman descriptive only; no causal inference or significance claims; family medians equally weighted in sensitivity; median splits exploratory; no new missingness mechanisms tested",
+  "descriptor_correlations": [
+    {
+      "descriptor": "series_length",
+      "n_datasets": 88,
+      "n_families": 47,
+      "spearman_dataset": 0.171109809558073,
+      "spearman_family_medians": 0.052751834214472,
+      "median_cut": 315.0
+    },
+    {
+      "descriptor": "n_train",
+      "n_datasets": 88,
+      "n_families": 47,
+      "spearman_dataset": -0.262079630732098,
+      "spearman_family_medians": -0.18231774281142,
+      "median_cut": 190.5
+    },
+    {
+      "descriptor": "n_classes",
+      "n_datasets": 88,
+      "n_families": 47,
+      "spearman_dataset": -0.011892296971915,
+      "spearman_family_medians": -0.05131068566426,
+      "median_cut": 4.0
+    },
+    {
+      "descriptor": "imbalance_ratio",
+      "n_datasets": 88,
+      "n_families": 47,
+      "spearman_dataset": -0.175447252929335,
+      "spearman_family_medians": -0.140341090951906,
+      "median_cut": 1.277857142857143
+    },
+    {
+      "descriptor": "lag1_autocorrelation_median",
+      "n_datasets": 88,
+      "n_families": 47,
+      "spearman_dataset": -0.108996768317849,
+      "spearman_family_medians": -0.222247918593895,
+      "median_cut": 0.977500427884568
+    },
+    {
+      "descriptor": "normalized_roughness_median",
+      "n_datasets": 88,
+      "n_families": 47,
+      "spearman_dataset": 0.186107332023096,
+      "spearman_family_medians": 0.291512488436633,
+      "median_cut": 0.169492892881108
+    }
+  ],
+  "condition_statistics": [
+    {
+      "mechanism": "random",
+      "requested_pct": "mean",
+      "mean_delta": 0.001996585524237,
+      "family_ci_low": -0.00570994754458,
+      "family_ci_high": 0.010185633061238,
+      "p_family_holm": 1.0,
+      "wins": 47,
+      "losses": 40
+    },
+    {
+      "mechanism": "random",
+      "requested_pct": "20",
+      "mean_delta": -0.000535772950436,
+      "family_ci_low": -0.004062022292184,
+      "family_ci_high": 0.003931155838738,
+      "p_family_holm": 1.0,
+      "wins": 40,
+      "losses": 43
+    },
+    {
+      "mechanism": "random",
+      "requested_pct": "50",
+      "mean_delta": -0.00433638270862,
+      "family_ci_low": -0.011583168645157,
+      "family_ci_high": 0.003538888790863,
+      "p_family_holm": 1.0,
+      "wins": 35,
+      "losses": 48
+    },
+    {
+      "mechanism": "random",
+      "requested_pct": "80",
+      "mean_delta": 0.010861912231767,
+      "family_ci_low": -0.006881287439351,
+      "family_ci_high": 0.029395169160412,
+      "p_family_holm": 1.0,
+      "wins": 53,
+      "losses": 33
+    },
+    {
+      "mechanism": "block",
+      "requested_pct": "mean",
+      "mean_delta": 0.103882541630967,
+      "family_ci_low": 0.074953875016702,
+      "family_ci_high": 0.139222943183399,
+      "p_family_holm": 3.9999600004e-05,
+      "wins": 76,
+      "losses": 12
+    },
+    {
+      "mechanism": "block",
+      "requested_pct": "20",
+      "mean_delta": 0.046347740565364,
+      "family_ci_low": 0.019384559214481,
+      "family_ci_high": 0.08128840748304,
+      "p_family_holm": 0.00539994600054,
+      "wins": 59,
+      "losses": 28
+    },
+    {
+      "mechanism": "block",
+      "requested_pct": "50",
+      "mean_delta": 0.157548143399784,
+      "family_ci_low": 0.112158038353964,
+      "family_ci_high": 0.213419683376289,
+      "p_family_holm": 0.000119998800012,
+      "wins": 78,
+      "losses": 10
+    },
+    {
+      "mechanism": "block",
+      "requested_pct": "80",
+      "mean_delta": 0.107751740927754,
+      "family_ci_low": 0.077839452170068,
+      "family_ci_high": 0.13944809614003,
+      "p_family_holm": 0.000119998800012,
+      "wins": 74,
+      "losses": 13
+    },
+    {
+      "mechanism": "intermittent",
+      "requested_pct": "mean",
+      "mean_delta": 0.039167161754582,
+      "family_ci_low": 0.014870650806556,
+      "family_ci_high": 0.071796732330567,
+      "p_family_holm": 0.005489945100549,
+      "wins": 60,
+      "losses": 28
+    },
+    {
+      "mechanism": "intermittent",
+      "requested_pct": "20",
+      "mean_delta": 0.003279561081469,
+      "family_ci_low": -0.019075074294512,
+      "family_ci_high": 0.032399817589913,
+      "p_family_holm": 1.0,
+      "wins": 33,
+      "losses": 52
+    },
+    {
+      "mechanism": "intermittent",
+      "requested_pct": "50",
+      "mean_delta": 0.061400209471484,
+      "family_ci_low": 0.022424950929565,
+      "family_ci_high": 0.113571567941682,
+      "p_family_holm": 0.016589834101659,
+      "wins": 62,
+      "losses": 26
+    },
+    {
+      "mechanism": "intermittent",
+      "requested_pct": "80",
+      "mean_delta": 0.052821714710793,
+      "family_ci_low": 0.03255599240422,
+      "family_ci_high": 0.078222179592036,
+      "p_family_holm": 0.000119998800012,
+      "wins": 67,
+      "losses": 21
+    },
+    {
+      "mechanism": "value_dependent",
+      "requested_pct": "mean",
+      "mean_delta": 0.002681586882696,
+      "family_ci_low": -0.006925235132996,
+      "family_ci_high": 0.012687479859766,
+      "p_family_holm": 1.0,
+      "wins": 51,
+      "losses": 36
+    },
+    {
+      "mechanism": "value_dependent",
+      "requested_pct": "20",
+      "mean_delta": -0.009489621597559,
+      "family_ci_low": -0.022461928886456,
+      "family_ci_high": -0.000223786042342,
+      "p_family_holm": 0.392246077539225,
+      "wins": 30,
+      "losses": 53
+    },
+    {
+      "mechanism": "value_dependent",
+      "requested_pct": "50",
+      "mean_delta": -0.01105460748426,
+      "family_ci_low": -0.024054649759838,
+      "family_ci_high": -0.0005118965814,
+      "p_family_holm": 0.379616203837962,
+      "wins": 35,
+      "losses": 49
+    },
+    {
+      "mechanism": "value_dependent",
+      "requested_pct": "80",
+      "mean_delta": 0.028588989729906,
+      "family_ci_low": 0.011717894088671,
+      "family_ci_high": 0.049340533710414,
+      "p_family_holm": 0.01319986800132,
+      "wins": 62,
+      "losses": 22
+    }
+  ],
+  "top5": [
+    {
+      "dataset": "PigCVP",
+      "family": "pig_pressure",
+      "delta": 0.281134711730586
+    },
+    {
+      "dataset": "PigArtPressure",
+      "family": "pig_pressure",
+      "delta": 0.209688637921246
+    },
+    {
+      "dataset": "ShapeletSim",
+      "family": "single:ShapeletSim",
+      "delta": 0.199602902918937
+    },
+    {
+      "dataset": "PigAirwayPressure",
+      "family": "pig_pressure",
+      "delta": 0.159674032480302
+    },
+    {
+      "dataset": "SonyAIBORobotSurface1",
+      "family": "sony_aibo",
+      "delta": 0.12056382423044
+    }
+  ],
+  "bottom5": [
+    {
+      "dataset": "Adiac",
+      "family": "single:Adiac",
+      "delta": -0.055325779786047
+    },
+    {
+      "dataset": "NonInvasiveFetalECGThorax2",
+      "family": "ecg",
+      "delta": -0.039484290120879
+    },
+    {
+      "dataset": "Car",
+      "family": "single:Car",
+      "delta": -0.035783112590719
+    },
+    {
+      "dataset": "Meat",
+      "family": "single:Meat",
+      "delta": -0.033201738924345
+    },
+    {
+      "dataset": "Herring",
+      "family": "single:Herring",
+      "delta": -0.0281616937775
+    }
+  ],
+  "output_sha256": {
+    "dataset_descriptors_deltas.csv": "b86cd15d83ead548316d94eb6131afbfa22fa7f17b40990d1457b31c35c79c1f",
+    "descriptor_correlations.csv": "81cbf3ca49f7d52961b0d30d8683f5aebb6056e9dbe6e911f5d36897cb9a9dea",
+    "descriptor_median_groups.csv": "a56d9d3a1948bb7b0bfb2dc066142b7c41988034eb188e338cdd387a320b2171",
+    "family_effects.csv": "794ff68c706c511b9fbc752fdb408400527416197f3ef2a7b9a07e3d96f627e5",
+    "condition_statistics.csv": "6230b2e9218b3a3c896252a1069997ff76a05544cc7e8b9594b5cb2f37c9798b"
+  }
+}

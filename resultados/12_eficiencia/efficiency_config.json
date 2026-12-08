@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "script_sha256": "26e4064247b192cc14c600c7fce4561900ce6b4f648e8357459dae820bbedde0",
+  "freeze_sha256": "2e607f05ce644cc99444e981ea7c82723f059ac25e6d0a3f02053748a3cca68e",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "dependencies": {
+    "codigo3.py": "1406f398540f9fe1290006d9784f0b87d38b045e52900e2a5fb56ac4a7069330",
+    "codigo5.py": "c97af69137d4a5b7c0f59bf6c49bf58eff2256b0c95627e86f053c8eb831e2ef",
+    "codigo6.py": "a350ac97a61d785d716b76499303028f3a29a4778242bea0640d502763467e82",
+    "codigo8.py": "55933f0da3f6972537ddb48dd33312b15b12ae33297c3b92add0fb9b93d9e9a1",
+    "codigo9.py": "b4e7e05e2ab2e5102767ccf72c95c01b9d65ed431c6b48ca5f0befee3f33203f",
+    "codigo10.py": "53b4aa1237cc3be61a2ed5a506714c4e64d64333a7666704a01983e74e6e38a9"
+  },
+  "jobs": 2,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 2,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\orduz\\Desktop\\MaskROCKET\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 2,
+      "prefix": "vcomp",
+      "filepath": "C:\\Users\\orduz\\Desktop\\MaskROCKET\\.venv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 2,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\orduz\\Desktop\\MaskROCKET\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "conditions": [
+    [
+      "clean",
+      0
+    ],
+    [
+      "random",
+      50
+    ],
+    [
+      "block",
+      50
+    ],
+    [
+      "intermittent",
+      50
+    ],
+    [
+      "value_dependent",
+      50
+    ]
+  ],
+  "fold": 0,
+  "replicate": 0,
+  "repeats": 5,
+  "max_batch": 32,
+  "scope": "development latency diagnostic; one frozen model per dataset; identical samples; no TEST; memory footprint only feature output, not peak RSS"
+}

@@ -1,0 +1,35 @@
+{
+  "script_version": "1.0",
+  "python": "3.14.4",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "benchmark_csv_sha256": "9bbbb2ef088cae5585c5540f5ce50b31a8fa7d82f9b8d52454f700eff5771abf",
+  "datasets_processed": 112,
+  "n_train_processed": 56786,
+  "n_test_metadata": 124165,
+  "test_series_read": 0,
+  "total_train_observations": 23648732,
+  "min_series_length": 15,
+  "max_series_length": 2844,
+  "min_classes": 2,
+  "max_classes": 60,
+  "constant_train_series": 0,
+  "datasets_with_constant_series": 0,
+  "datasets_with_singleton_class": 3,
+  "descriptor_definitions": {
+    "std": "population standard deviation (ddof=0)",
+    "lag1_autocorrelation": "sum(centered[t]*centered[t+1])/sum(centered**2)",
+    "normalized_roughness": "RMS(first differences)/population std",
+    "constant_series": "exact equality of min and max; autocorrelation and roughness undefined",
+    "quantiles": "linear interpolation at (n-1)*p",
+    "benchmark_distributions": "equal weight per dataset; descriptor summaries use per-dataset medians"
+  },
+  "issues": [],
+  "characterization_verified": true,
+  "output_sha256": {
+    "benchmark_distributions.csv": "16460b446292574fd809bd299c7eab6249a216c9d6d4fdb00dc88b895d5662a8",
+    "dataset_characterization.csv": "2e833c5dabd07cd8a43548aa0f4b523d90d71c8dade5a347c51e9cee1397be55",
+    "descriptor_distributions.csv": "5207ba7770341d49624d491a6064202d916b4307dfb47e06193479d0aaf00278",
+    "train_class_distribution.csv": "db75e024bd2ca7711f6454067c05a278b93ace6bd2fa27a8c9fdf62562bece38",
+    "train_series_statistics.csv": "46963e9e45e199480dcfc64e1438ac19c189331d6d63683afb36c997ddf93199"
+  }
+}

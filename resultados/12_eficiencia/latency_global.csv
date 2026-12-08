@@ -1,0 +1,3 @@
+﻿batch_mode,n_dataset_conditions,median_paired_latency_ratio,median_official_batch_ms,median_maskrocket_batch_ms
+single,96,2.4093821914587625,0.7718,1.94475
+batch,96,6.349600410867432,2.49925,16.192500000000003

@@ -1,0 +1,1160 @@
+{
+  "version": "1.0",
+  "script_sha256": "a8fd4423e139fc693a4a59cd49b5e58b04ea4ddc1d4afdd4905e9b82fc71ec90",
+  "freeze_sha256": "2e607f05ce644cc99444e981ea7c82723f059ac25e6d0a3f02053748a3cca68e",
+  "protocol_sha256": "266aea571b7f4dcec5196d00d5d7453e13612c498e5e4a2f7db1c8061404209c",
+  "archive_sha256": "662b07ff7c0ad14c9e541edb345ec3d5ddf0bd483494e18a8fc8d8ca715481dc",
+  "sources": {
+    "codigo3.py": "1406f398540f9fe1290006d9784f0b87d38b045e52900e2a5fb56ac4a7069330",
+    "codigo5.py": "c97af69137d4a5b7c0f59bf6c49bf58eff2256b0c95627e86f053c8eb831e2ef",
+    "codigo6.py": "a350ac97a61d785d716b76499303028f3a29a4778242bea0640d502763467e82",
+    "codigo8.py": "55933f0da3f6972537ddb48dd33312b15b12ae33297c3b92add0fb9b93d9e9a1",
+    "codigo9.py": "b4e7e05e2ab2e5102767ccf72c95c01b9d65ed431c6b48ca5f0befee3f33203f",
+    "codigo10.py": "53b4aa1237cc3be61a2ed5a506714c4e64d64333a7666704a01983e74e6e38a9",
+    "codigo12.py": "26e4064247b192cc14c600c7fce4561900ce6b4f648e8357459dae820bbedde0",
+    "codigo13_corregido.py": "0e564adb2bae185582197410468fb0e6461eaa1cfbdf811390b9fba2e95af0c0",
+    "codigo14.py": "3fbd97dd07bb72829cf880057738f560aabe8b3b0d99482bb554d696e257af76",
+    "codigo15.py": "a5633c44d2930d0ea0b9a45cf815cea3abc92f400c04be7660213be150f878fd"
+  },
+  "stage15_summary_sha256": "ec3c795c0cf600b75b3511b3e9af50eed2e0fe3c2f5ca6f6dfd7cefad80c96d9",
+  "seed": 2026,
+  "threads": 2,
+  "batch": 128,
+  "methods": [
+    "official_linear",
+    "gap_weighted",
+    "support_valid",
+    "support_weighted",
+    "minirocket_9996_linear",
+    "rocket_1000_linear",
+    "multirocket_1008_linear",
+    "catch24_linear"
+  ],
+  "specialist_methods": [
+    "dtw_linear",
+    "dtw_arow"
+  ],
+  "specialist_cell_cap": 50000000,
+  "conditions": [
+    [
+      "clean",
+      0,
+      -1
+    ],
+    [
+      "random",
+      20,
+      0
+    ],
+    [
+      "random",
+      50,
+      0
+    ],
+    [
+      "random",
+      80,
+      0
+    ],
+    [
+      "random",
+      20,
+      1
+    ],
+    [
+      "random",
+      50,
+      1
+    ],
+    [
+      "random",
+      80,
+      1
+    ],
+    [
+      "random",
+      20,
+      2
+    ],
+    [
+      "random",
+      50,
+      2
+    ],
+    [
+      "random",
+      80,
+      2
+    ],
+    [
+      "random",
+      20,
+      3
+    ],
+    [
+      "random",
+      50,
+      3
+    ],
+    [
+      "random",
+      80,
+      3
+    ],
+    [
+      "random",
+      20,
+      4
+    ],
+    [
+      "random",
+      50,
+      4
+    ],
+    [
+      "random",
+      80,
+      4
+    ],
+    [
+      "block",
+      20,
+      0
+    ],
+    [
+      "block",
+      50,
+      0
+    ],
+    [
+      "block",
+      80,
+      0
+    ],
+    [
+      "block",
+      20,
+      1
+    ],
+    [
+      "block",
+      50,
+      1
+    ],
+    [
+      "block",
+      80,
+      1
+    ],
+    [
+      "block",
+      20,
+      2
+    ],
+    [
+      "block",
+      50,
+      2
+    ],
+    [
+      "block",
+      80,
+      2
+    ],
+    [
+      "block",
+      20,
+      3
+    ],
+    [
+      "block",
+      50,
+      3
+    ],
+    [
+      "block",
+      80,
+      3
+    ],
+    [
+      "block",
+      20,
+      4
+    ],
+    [
+      "block",
+      50,
+      4
+    ],
+    [
+      "block",
+      80,
+      4
+    ],
+    [
+      "intermittent",
+      20,
+      0
+    ],
+    [
+      "intermittent",
+      50,
+      0
+    ],
+    [
+      "intermittent",
+      80,
+      0
+    ],
+    [
+      "intermittent",
+      20,
+      1
+    ],
+    [
+      "intermittent",
+      50,
+      1
+    ],
+    [
+      "intermittent",
+      80,
+      1
+    ],
+    [
+      "intermittent",
+      20,
+      2
+    ],
+    [
+      "intermittent",
+      50,
+      2
+    ],
+    [
+      "intermittent",
+      80,
+      2
+    ],
+    [
+      "intermittent",
+      20,
+      3
+    ],
+    [
+      "intermittent",
+      50,
+      3
+    ],
+    [
+      "intermittent",
+      80,
+      3
+    ],
+    [
+      "intermittent",
+      20,
+      4
+    ],
+    [
+      "intermittent",
+      50,
+      4
+    ],
+    [
+      "intermittent",
+      80,
+      4
+    ],
+    [
+      "value_dependent",
+      20,
+      0
+    ],
+    [
+      "value_dependent",
+      50,
+      0
+    ],
+    [
+      "value_dependent",
+      80,
+      0
+    ],
+    [
+      "value_dependent",
+      20,
+      1
+    ],
+    [
+      "value_dependent",
+      50,
+      1
+    ],
+    [
+      "value_dependent",
+      80,
+      1
+    ],
+    [
+      "value_dependent",
+      20,
+      2
+    ],
+    [
+      "value_dependent",
+      50,
+      2
+    ],
+    [
+      "value_dependent",
+      80,
+      2
+    ],
+    [
+      "value_dependent",
+      20,
+      3
+    ],
+    [
+      "value_dependent",
+      50,
+      3
+    ],
+    [
+      "value_dependent",
+      80,
+      3
+    ],
+    [
+      "value_dependent",
+      20,
+      4
+    ],
+    [
+      "value_dependent",
+      50,
+      4
+    ],
+    [
+      "value_dependent",
+      80,
+      4
+    ]
+  ],
+  "selection": [
+    {
+      "dataset": "Adiac",
+      "family": "single:Adiac",
+      "n_train": 390,
+      "n_test": 391,
+      "series_length": 176,
+      "dtw_cells": 4723530240,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Beef",
+      "family": "single:Beef",
+      "n_train": 30,
+      "n_test": 30,
+      "series_length": 470,
+      "dtw_cells": 198810000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Car",
+      "family": "single:Car",
+      "n_train": 60,
+      "n_test": 60,
+      "series_length": 577,
+      "dtw_cells": 1198544400,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Chinatown",
+      "family": "single:Chinatown",
+      "n_train": 20,
+      "n_test": 343,
+      "series_length": 24,
+      "dtw_cells": 3951360,
+      "dtw_eligible": true
+    },
+    {
+      "dataset": "CinCECGTorso",
+      "family": "ecg",
+      "n_train": 40,
+      "n_test": 1380,
+      "series_length": 1639,
+      "dtw_cells": 148284919200,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Computers",
+      "family": "single:Computers",
+      "n_train": 250,
+      "n_test": 250,
+      "series_length": 720,
+      "dtw_cells": 32400000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "CricketX",
+      "family": "cricket",
+      "n_train": 390,
+      "n_test": 390,
+      "series_length": 300,
+      "dtw_cells": 13689000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "CricketY",
+      "family": "cricket",
+      "n_train": 390,
+      "n_test": 390,
+      "series_length": 300,
+      "dtw_cells": 13689000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "CricketZ",
+      "family": "cricket",
+      "n_train": 390,
+      "n_test": 390,
+      "series_length": 300,
+      "dtw_cells": 13689000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Crop",
+      "family": "single:Crop",
+      "n_train": 7200,
+      "n_test": 16800,
+      "series_length": 46,
+      "dtw_cells": 255951360000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "DiatomSizeReduction",
+      "family": "single:DiatomSizeReduction",
+      "n_train": 16,
+      "n_test": 306,
+      "series_length": 345,
+      "dtw_cells": 582746400,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "DistalPhalanxOutlineAgeGroup",
+      "family": "phalanx",
+      "n_train": 400,
+      "n_test": 139,
+      "series_length": 80,
+      "dtw_cells": 355840000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "DistalPhalanxOutlineCorrect",
+      "family": "phalanx",
+      "n_train": 600,
+      "n_test": 276,
+      "series_length": 80,
+      "dtw_cells": 1059840000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "DistalPhalanxTW",
+      "family": "phalanx",
+      "n_train": 400,
+      "n_test": 139,
+      "series_length": 80,
+      "dtw_cells": 355840000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ECG200",
+      "family": "ecg",
+      "n_train": 100,
+      "n_test": 100,
+      "series_length": 96,
+      "dtw_cells": 92160000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ECG5000",
+      "family": "ecg",
+      "n_train": 500,
+      "n_test": 4500,
+      "series_length": 140,
+      "dtw_cells": 44100000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ECGFiveDays",
+      "family": "ecg",
+      "n_train": 23,
+      "n_test": 861,
+      "series_length": 136,
+      "dtw_cells": 366276288,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ElectricDevices",
+      "family": "appliances",
+      "n_train": 8926,
+      "n_test": 7711,
+      "series_length": 96,
+      "dtw_cells": 634322405376,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "EthanolLevel",
+      "family": "single:EthanolLevel",
+      "n_train": 504,
+      "n_test": 500,
+      "series_length": 1751,
+      "dtw_cells": 772632252000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "FaceAll",
+      "family": "face",
+      "n_train": 560,
+      "n_test": 1690,
+      "series_length": 131,
+      "dtw_cells": 16241170400,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "FaceFour",
+      "family": "face",
+      "n_train": 24,
+      "n_test": 88,
+      "series_length": 350,
+      "dtw_cells": 258720000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "FacesUCR",
+      "family": "face",
+      "n_train": 200,
+      "n_test": 2050,
+      "series_length": 131,
+      "dtw_cells": 7036010000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "FiftyWords",
+      "family": "words",
+      "n_train": 450,
+      "n_test": 455,
+      "series_length": 270,
+      "dtw_cells": 14926275000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "FreezerRegularTrain",
+      "family": "freezer",
+      "n_train": 150,
+      "n_test": 2850,
+      "series_length": 301,
+      "dtw_cells": 38731927500,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "FreezerSmallTrain",
+      "family": "freezer",
+      "n_train": 28,
+      "n_test": 2850,
+      "series_length": 301,
+      "dtw_cells": 7229959800,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "GunPoint",
+      "family": "gunpoint",
+      "n_train": 50,
+      "n_test": 150,
+      "series_length": 150,
+      "dtw_cells": 168750000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "GunPointAgeSpan",
+      "family": "gunpoint",
+      "n_train": 135,
+      "n_test": 316,
+      "series_length": 150,
+      "dtw_cells": 959850000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "GunPointMaleVersusFemale",
+      "family": "gunpoint",
+      "n_train": 135,
+      "n_test": 316,
+      "series_length": 150,
+      "dtw_cells": 959850000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "GunPointOldVersusYoung",
+      "family": "gunpoint",
+      "n_train": 136,
+      "n_test": 315,
+      "series_length": 150,
+      "dtw_cells": 963900000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Ham",
+      "family": "single:Ham",
+      "n_train": 109,
+      "n_test": 105,
+      "series_length": 431,
+      "dtw_cells": 2126034645,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Herring",
+      "family": "single:Herring",
+      "n_train": 64,
+      "n_test": 64,
+      "series_length": 512,
+      "dtw_cells": 1073741824,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "HouseTwenty",
+      "family": "single:HouseTwenty",
+      "n_train": 40,
+      "n_test": 119,
+      "series_length": 2000,
+      "dtw_cells": 19040000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "InlineSkate",
+      "family": "single:InlineSkate",
+      "n_train": 100,
+      "n_test": 550,
+      "series_length": 1882,
+      "dtw_cells": 194805820000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "InsectEPGRegularTrain",
+      "family": "insect_epg",
+      "n_train": 62,
+      "n_test": 249,
+      "series_length": 601,
+      "dtw_cells": 5576221038,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "InsectEPGSmallTrain",
+      "family": "insect_epg",
+      "n_train": 17,
+      "n_test": 249,
+      "series_length": 601,
+      "dtw_cells": 1528963833,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "InsectWingbeatSound",
+      "family": "single:InsectWingbeatSound",
+      "n_train": 220,
+      "n_test": 1980,
+      "series_length": 256,
+      "dtw_cells": 28547481600,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ItalyPowerDemand",
+      "family": "single:ItalyPowerDemand",
+      "n_train": 67,
+      "n_test": 1029,
+      "series_length": 24,
+      "dtw_cells": 39711168,
+      "dtw_eligible": true
+    },
+    {
+      "dataset": "LargeKitchenAppliances",
+      "family": "appliances",
+      "n_train": 375,
+      "n_test": 375,
+      "series_length": 720,
+      "dtw_cells": 72900000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Lightning2",
+      "family": "lightning",
+      "n_train": 60,
+      "n_test": 61,
+      "series_length": 637,
+      "dtw_cells": 1485114540,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Lightning7",
+      "family": "lightning",
+      "n_train": 70,
+      "n_test": 73,
+      "series_length": 319,
+      "dtw_cells": 519998710,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Mallat",
+      "family": "single:Mallat",
+      "n_train": 55,
+      "n_test": 2345,
+      "series_length": 1024,
+      "dtw_cells": 135240089600,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Meat",
+      "family": "single:Meat",
+      "n_train": 60,
+      "n_test": 60,
+      "series_length": 448,
+      "dtw_cells": 722534400,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "MiddlePhalanxOutlineAgeGroup",
+      "family": "phalanx",
+      "n_train": 400,
+      "n_test": 154,
+      "series_length": 80,
+      "dtw_cells": 394240000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "MiddlePhalanxOutlineCorrect",
+      "family": "phalanx",
+      "n_train": 600,
+      "n_test": 291,
+      "series_length": 80,
+      "dtw_cells": 1117440000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "MiddlePhalanxTW",
+      "family": "phalanx",
+      "n_train": 399,
+      "n_test": 154,
+      "series_length": 80,
+      "dtw_cells": 393254400,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "MixedShapesRegularTrain",
+      "family": "mixed_shapes",
+      "n_train": 500,
+      "n_test": 2425,
+      "series_length": 1024,
+      "dtw_cells": 1271398400000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "MixedShapesSmallTrain",
+      "family": "mixed_shapes",
+      "n_train": 100,
+      "n_test": 2425,
+      "series_length": 1024,
+      "dtw_cells": 254279680000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "MoteStrain",
+      "family": "single:MoteStrain",
+      "n_train": 20,
+      "n_test": 1252,
+      "series_length": 84,
+      "dtw_cells": 176682240,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "NonInvasiveFetalECGThorax1",
+      "family": "ecg",
+      "n_train": 1800,
+      "n_test": 1965,
+      "series_length": 750,
+      "dtw_cells": 1989562500000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "NonInvasiveFetalECGThorax2",
+      "family": "ecg",
+      "n_train": 1800,
+      "n_test": 1965,
+      "series_length": 750,
+      "dtw_cells": 1989562500000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "OliveOil",
+      "family": "single:OliveOil",
+      "n_train": 30,
+      "n_test": 30,
+      "series_length": 570,
+      "dtw_cells": 292410000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "PhalangesOutlinesCorrect",
+      "family": "phalanx",
+      "n_train": 1800,
+      "n_test": 858,
+      "series_length": 80,
+      "dtw_cells": 9884160000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Phoneme",
+      "family": "single:Phoneme",
+      "n_train": 214,
+      "n_test": 1896,
+      "series_length": 1024,
+      "dtw_cells": 425453420544,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "PigAirwayPressure",
+      "family": "pig_pressure",
+      "n_train": 104,
+      "n_test": 208,
+      "series_length": 2000,
+      "dtw_cells": 86528000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "PigArtPressure",
+      "family": "pig_pressure",
+      "n_train": 104,
+      "n_test": 208,
+      "series_length": 2000,
+      "dtw_cells": 86528000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "PigCVP",
+      "family": "pig_pressure",
+      "n_train": 104,
+      "n_test": 208,
+      "series_length": 2000,
+      "dtw_cells": 86528000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "PowerCons",
+      "family": "single:PowerCons",
+      "n_train": 180,
+      "n_test": 180,
+      "series_length": 144,
+      "dtw_cells": 671846400,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ProximalPhalanxOutlineAgeGroup",
+      "family": "phalanx",
+      "n_train": 400,
+      "n_test": 205,
+      "series_length": 80,
+      "dtw_cells": 524800000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ProximalPhalanxOutlineCorrect",
+      "family": "phalanx",
+      "n_train": 600,
+      "n_test": 291,
+      "series_length": 80,
+      "dtw_cells": 1117440000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ProximalPhalanxTW",
+      "family": "phalanx",
+      "n_train": 400,
+      "n_test": 205,
+      "series_length": 80,
+      "dtw_cells": 524800000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "RefrigerationDevices",
+      "family": "appliances",
+      "n_train": 375,
+      "n_test": 375,
+      "series_length": 720,
+      "dtw_cells": 72900000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ScreenType",
+      "family": "appliances",
+      "n_train": 375,
+      "n_test": 375,
+      "series_length": 720,
+      "dtw_cells": 72900000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "SemgHandGenderCh2",
+      "family": "semg",
+      "n_train": 300,
+      "n_test": 600,
+      "series_length": 1500,
+      "dtw_cells": 405000000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "SemgHandMovementCh2",
+      "family": "semg",
+      "n_train": 450,
+      "n_test": 450,
+      "series_length": 1500,
+      "dtw_cells": 455625000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "SemgHandSubjectCh2",
+      "family": "semg",
+      "n_train": 450,
+      "n_test": 450,
+      "series_length": 1500,
+      "dtw_cells": 455625000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ShapeletSim",
+      "family": "single:ShapeletSim",
+      "n_train": 20,
+      "n_test": 180,
+      "series_length": 500,
+      "dtw_cells": 900000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ShapesAll",
+      "family": "single:ShapesAll",
+      "n_train": 600,
+      "n_test": 600,
+      "series_length": 512,
+      "dtw_cells": 94371840000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "SmallKitchenAppliances",
+      "family": "appliances",
+      "n_train": 375,
+      "n_test": 375,
+      "series_length": 720,
+      "dtw_cells": 72900000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "SonyAIBORobotSurface1",
+      "family": "sony_aibo",
+      "n_train": 20,
+      "n_test": 601,
+      "series_length": 70,
+      "dtw_cells": 58898000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "SonyAIBORobotSurface2",
+      "family": "sony_aibo",
+      "n_train": 27,
+      "n_test": 953,
+      "series_length": 65,
+      "dtw_cells": 108713475,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "StarLightCurves",
+      "family": "single:StarLightCurves",
+      "n_train": 1000,
+      "n_test": 8236,
+      "series_length": 1024,
+      "dtw_cells": 8636071936000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "SwedishLeaf",
+      "family": "single:SwedishLeaf",
+      "n_train": 500,
+      "n_test": 625,
+      "series_length": 128,
+      "dtw_cells": 5120000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Symbols",
+      "family": "single:Symbols",
+      "n_train": 25,
+      "n_test": 995,
+      "series_length": 398,
+      "dtw_cells": 3940299500,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "SyntheticControl",
+      "family": "single:SyntheticControl",
+      "n_train": 300,
+      "n_test": 300,
+      "series_length": 60,
+      "dtw_cells": 324000000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ToeSegmentation1",
+      "family": "toe",
+      "n_train": 40,
+      "n_test": 228,
+      "series_length": 277,
+      "dtw_cells": 699768480,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "ToeSegmentation2",
+      "family": "toe",
+      "n_train": 36,
+      "n_test": 130,
+      "series_length": 343,
+      "dtw_cells": 550597320,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Trace",
+      "family": "single:Trace",
+      "n_train": 100,
+      "n_test": 100,
+      "series_length": 275,
+      "dtw_cells": 756250000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "TwoLeadECG",
+      "family": "ecg",
+      "n_train": 23,
+      "n_test": 1139,
+      "series_length": 82,
+      "dtw_cells": 176148628,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "UMD",
+      "family": "single:UMD",
+      "n_train": 36,
+      "n_test": 144,
+      "series_length": 150,
+      "dtw_cells": 116640000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "UWaveGestureLibraryAll",
+      "family": "uwave",
+      "n_train": 896,
+      "n_test": 3582,
+      "series_length": 945,
+      "dtw_cells": 2866138732800,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "UWaveGestureLibraryX",
+      "family": "uwave",
+      "n_train": 896,
+      "n_test": 3582,
+      "series_length": 315,
+      "dtw_cells": 318459859200,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "UWaveGestureLibraryY",
+      "family": "uwave",
+      "n_train": 896,
+      "n_test": 3582,
+      "series_length": 315,
+      "dtw_cells": 318459859200,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "UWaveGestureLibraryZ",
+      "family": "uwave",
+      "n_train": 896,
+      "n_test": 3582,
+      "series_length": 315,
+      "dtw_cells": 318459859200,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Wine",
+      "family": "single:Wine",
+      "n_train": 57,
+      "n_test": 54,
+      "series_length": 234,
+      "dtw_cells": 168538968,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "WordSynonyms",
+      "family": "words",
+      "n_train": 267,
+      "n_test": 638,
+      "series_length": 270,
+      "dtw_cells": 12418223400,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Worms",
+      "family": "worms",
+      "n_train": 181,
+      "n_test": 77,
+      "series_length": 900,
+      "dtw_cells": 11288970000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "WormsTwoClass",
+      "family": "worms",
+      "n_train": 181,
+      "n_test": 77,
+      "series_length": 900,
+      "dtw_cells": 11288970000,
+      "dtw_eligible": false
+    },
+    {
+      "dataset": "Yoga",
+      "family": "single:Yoga",
+      "n_train": 300,
+      "n_test": 3000,
+      "series_length": 426,
+      "dtw_cells": 163328400000,
+      "dtw_eligible": false
+    }
+  ],
+  "external_parameters": {
+    "minirocket_9996_linear": "MiniRocket(n_jobs=2, n_kernels=9996, random_state=2026)",
+    "rocket_1000_linear": "RocketClassifier(n_jobs=2, n_kernels=1000, random_state=2026)",
+    "multirocket_1008_linear": "MultiRocketClassifier(n_jobs=2, n_kernels=1008, random_state=2026)",
+    "catch24_linear": "Catch22Classifier(n_jobs=2, random_state=2026)"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "numba": "0.63.1",
+    "sklearn": "1.7.2",
+    "scipy": "1.17.1",
+    "aeon": "1.4.0"
+  },
+  "train": "full official TRAIN, complete, no tuning",
+  "test": "full official TEST; only synthetic mask generator sees hidden values; clean scored separately; no per-test adaptation",
+  "primary": "paired dataset mean Macro-F1 gap_weighted minus official_linear, equal weights over 4 mechanisms, 3 rates, 5 replicates; 88 datasets",
+  "inference": "two-sided dataset sign-flip Monte Carlo 100000 draws, seed 2026; percentile paired dataset bootstrap 10000 draws, 95% CI; family-block sign-flip and family-cluster bootstrap sensitivity; assumptions of sign exchangeability and independence across units; other comparisons descriptive",
+  "metrics": "same stage06 score: macro F1 over labels present in TEST; predictions outside these labels counted as errors in accuracy and false negatives for true labels",
+  "specialist": "independent stage14 DTW reimplementation; full TRAIN and TEST only if metadata cell budget per condition <= cap; matched subset comparisons, no claim of original package parity",
+  "failure": "stop without dropping any dataset or method; resume same manifest only"
+}

@@ -1,0 +1,136 @@
+{
+  "script_version": "1.0",
+  "config_sha256": "8641cf3e24f0c5a2bdf5fd76453c5a02e7a7e37f7a94ed0708a6dd2f554d4a74",
+  "confirmatory_verified": true,
+  "issues": [],
+  "datasets": 88,
+  "specialist_datasets": 2,
+  "train_total": 42973,
+  "test_total": 103245,
+  "train_read_this_run": 300,
+  "test_read_this_run": 3000,
+  "development_series_read": 0,
+  "rows": 43188,
+  "ranking": {
+    "all88": [
+      {
+        "method": "rocket_1000_linear",
+        "mean_macro_f1": 0.5777166083810489,
+        "mean_balanced_accuracy": 0.603197631095917
+      },
+      {
+        "method": "gap_weighted",
+        "mean_macro_f1": 0.576826569328622,
+        "mean_balanced_accuracy": 0.5963525936920938
+      },
+      {
+        "method": "support_valid",
+        "mean_macro_f1": 0.5726460223941582,
+        "mean_balanced_accuracy": 0.5915625016592322
+      },
+      {
+        "method": "support_weighted",
+        "mean_macro_f1": 0.5694194932322426,
+        "mean_balanced_accuracy": 0.5868418877553504
+      },
+      {
+        "method": "minirocket_9996_linear",
+        "mean_macro_f1": 0.5678063698948985,
+        "mean_balanced_accuracy": 0.6010302075907089
+      },
+      {
+        "method": "official_linear",
+        "mean_macro_f1": 0.5398946003805014,
+        "mean_balanced_accuracy": 0.5719422563623466
+      },
+      {
+        "method": "multirocket_1008_linear",
+        "mean_macro_f1": 0.5372747468089468,
+        "mean_balanced_accuracy": 0.580516862304521
+      },
+      {
+        "method": "catch24_linear",
+        "mean_macro_f1": 0.50758963635098,
+        "mean_balanced_accuracy": 0.5457120638192459
+      }
+    ],
+    "dtw_matched": [
+      {
+        "method": "dtw_arow",
+        "mean_macro_f1": 0.8952050154771439,
+        "mean_balanced_accuracy": 0.9020128076236492
+      },
+      {
+        "method": "gap_weighted",
+        "mean_macro_f1": 0.8238066387011492,
+        "mean_balanced_accuracy": 0.8260234889801933
+      },
+      {
+        "method": "support_weighted",
+        "mean_macro_f1": 0.8168869835500961,
+        "mean_balanced_accuracy": 0.8215482095598361
+      },
+      {
+        "method": "support_valid",
+        "mean_macro_f1": 0.8086077470830443,
+        "mean_balanced_accuracy": 0.8133170090261768
+      },
+      {
+        "method": "rocket_1000_linear",
+        "mean_macro_f1": 0.7741843807151536,
+        "mean_balanced_accuracy": 0.7831785578369393
+      },
+      {
+        "method": "minirocket_9996_linear",
+        "mean_macro_f1": 0.7674683107967114,
+        "mean_balanced_accuracy": 0.7785452968462612
+      },
+      {
+        "method": "official_linear",
+        "mean_macro_f1": 0.7661641659377406,
+        "mean_balanced_accuracy": 0.7778959110960056
+      },
+      {
+        "method": "multirocket_1008_linear",
+        "mean_macro_f1": 0.7578767895683697,
+        "mean_balanced_accuracy": 0.7776837908975841
+      },
+      {
+        "method": "dtw_linear",
+        "mean_macro_f1": 0.7252615209704255,
+        "mean_balanced_accuracy": 0.750389209535502
+      },
+      {
+        "method": "catch24_linear",
+        "mean_macro_f1": 0.7171073988357087,
+        "mean_balanced_accuracy": 0.7429388738883936
+      }
+    ]
+  },
+  "primary": {
+    "mean_delta": 0.03693196894812053,
+    "median_delta": 0.027020557537721757,
+    "wins": 68,
+    "ties": 0,
+    "losses": 20,
+    "dataset_bootstrap_ci95": [
+      0.026102933684023066,
+      0.04877159899991589
+    ],
+    "dataset_signflip_p": 9.99990000099999e-06,
+    "family_count": 47,
+    "family_cluster_bootstrap_ci95": [
+      0.022577174205384194,
+      0.05623601460498547
+    ],
+    "family_signflip_p": 9.99990000099999e-06
+  },
+  "output_sha256": {
+    "confirmatory_config.json": "8641cf3e24f0c5a2bdf5fd76453c5a02e7a7e37f7a94ed0708a6dd2f554d4a74",
+    "workload_selection.csv": "cdfd4f46a2e1a2f52fa99efcff90223d5f7363b56a718f61751d1f9748b5d473",
+    "confirmatory_by_replicate.csv": "68e68de3222722ef7d7d5378b74e3858e93030dffe31dfcdebaf4fd36e7c0663",
+    "confirmatory_by_dataset.csv": "36a70ad0de9f005ee7466e35ed2a71cbd17789e1b61667178061a50ac2fbc74d",
+    "confirmatory_global.csv": "a72c30976113456b42a926d372096d3738136ffb4d475ecdd4f604afab817e23",
+    "primary_paired.csv": "3ca3a3b9c8d812f7fc8dfadb8c4eed13d074c391dfc6747a3750ec262f26428f"
+  }
+}
